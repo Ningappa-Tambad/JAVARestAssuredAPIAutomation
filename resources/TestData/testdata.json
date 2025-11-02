@@ -1,0 +1,14 @@
+{
+  "username": "postman",
+  "password": "password",
+  "endPoint": "users",
+  "languages" : ["java","python","javascript"],
+  "marks" : [1,2,3],
+  "contacts": [
+    "email: ningaraj@gmail.com",
+    "phone:9071191215",
+    "city: bangalore",
+    "Area:judicial Layout",
+    "state: karnataka"
+  ]
+}

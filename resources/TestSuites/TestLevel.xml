@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Automation smoke suite" parallel="classes" thread-count="2">
+    <test name="Automation Test Get users">
+        <classes>
+            <class name="userManagement.getUsers"/>
+        </classes>
+    </test>
+    <test name="Automation Test Postman Echo">
+        <classes>
+            <class name="userManagement.getPostmanEcho"/>
+        </classes>
+    </test>
+</suite>

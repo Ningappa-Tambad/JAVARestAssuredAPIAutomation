@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Automation smoke suite">
+  <test name="API Users Test Cases">
+  <groups>
+    <run>
+      <include name="SmokeSuite"/>
+    </run>
+  </groups>
+      <classes>
+            <class name="userManagement.getUsers"/>
+      </classes>
+  </test>
+</suite>
