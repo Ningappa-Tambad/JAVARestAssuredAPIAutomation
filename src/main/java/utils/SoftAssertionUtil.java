@@ -4,43 +4,52 @@ import org.testng.asserts.SoftAssert;
 
 public class SoftAssertionUtil {
 
-    private SoftAssert softAssert;
+    private static SoftAssert softAssertInstance;
 
-    public SoftAssertionUtil() {
-        softAssert= new SoftAssert();
+    private SoftAssertionUtil()
+    {
+
+    }
+    public static SoftAssert getSoftAssertInstance()
+    {
+        if(softAssertInstance == null)
+        {
+            softAssertInstance = new SoftAssert();
+        }
+        return softAssertInstance;
     }
 
-   public void assertEquals(Object actual, Object expected, String message) {
+   public static void assertEquals(Object actual, Object expected, String message) {
 
         try
         {
-            softAssert.assertEquals(actual, expected, message);
+            getSoftAssertInstance().assertEquals(actual, expected, message);
         } catch (AssertionError e) {
-            softAssert.fail(message);
+            getSoftAssertInstance().fail(message);
         }
     }
 
-    public void assertTrue(boolean condition, String message) {
+    public static void assertTrue(boolean condition, String message) {
 
         try
         {
-            softAssert.assertTrue(condition, message);
+            getSoftAssertInstance().assertTrue(condition, message);
         } catch (AssertionError e) {
-            softAssert.fail(message);
+            getSoftAssertInstance().fail(message);
         }
     }
 
-    public void assertAll() {
-        softAssert.assertAll();
+    public static void assertAll() {
+        getSoftAssertInstance().assertAll();
     }
 
     public void assertFalse(boolean condition, String message) {
 
         try
         {
-            softAssert.assertFalse(condition, message);
+            getSoftAssertInstance().assertFalse(condition, message);
         } catch (AssertionError e) {
-            softAssert.fail(message);
+            getSoftAssertInstance().fail(message);
         }
     }
 

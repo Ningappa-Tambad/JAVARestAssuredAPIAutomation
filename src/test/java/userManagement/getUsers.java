@@ -365,10 +365,10 @@ public class getUsers {
                 .extract().response();
         response.then().body("data",hasSize(6));
 
-        SoftAssertionUtil softAssertionUtil=new SoftAssertionUtil();
-        softAssertionUtil.assertEquals(response.getStatusCode(),StatusCode.SUCCESS.code,
+       // SoftAssertionUtil softAssertionUtil=new SoftAssertionUtil();
+        SoftAssertionUtil.assertEquals(response.getStatusCode(),StatusCode.SUCCESS.code,
                 "Status code is not matching");
-        softAssertionUtil.assertAll();
+        SoftAssertionUtil.assertAll();
         System.out.println("validate with Soft Assert Util executed successfully");
 
     }
