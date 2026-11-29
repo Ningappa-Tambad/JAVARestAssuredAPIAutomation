@@ -14,6 +14,8 @@ public enum StatusCode
     SERVICE_UNAVAILABLE(503, "The server is currently unable to handle the request");
 
 //added comment
+
+    //Added code
     public final int code;
     private final String message;
 
