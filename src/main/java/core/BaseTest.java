@@ -57,6 +57,8 @@ public class BaseTest
             }
         }
 
+    //AFTER SUITE CODE
+
         @AfterSuite(alwaysRun = true)
         public void endReport()
         {

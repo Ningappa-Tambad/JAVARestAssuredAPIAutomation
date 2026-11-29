@@ -13,7 +13,7 @@ public enum StatusCode
     INTERNAL_SERVER_ERROR(500, "The server encountered an unexpected condition"),
     SERVICE_UNAVAILABLE(503, "The server is currently unable to handle the request");
 
-
+//added comment
     public final int code;
     private final String message;
 
